@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AeroPredict AI - Flight Ticket Price Prediction Platform
 
 A full-stack AI-powered SaaS platform that predicts airline ticket prices between Indian airports for future travel dates. This application uses a hybrid mathematical and Machine Learning model (XGBoost) trained on a synthetically generated dataset based on real-world constraints.
@@ -64,3 +65,7 @@ Performance Target achieved: RMSE < 1200 INR.
 - **Smart Recommendations**: The system suggests the best booking window based on AI trends.
 - **Real-time Confidence Score**: Gives the confidence level of the prediction based on the route and booking distance.
 - **Futuristic UI**: Built using glassmorphism, glowing neon borders, and dynamic Framer Motion animations.
+=======
+# smart-route-ai
+AI-powered multi-modal route optimization system combining real-time data and intelligent decision making
+>>>>>>> 31b1e1ad7e46ef0a692b25a71e6c94c76e93c5cd
